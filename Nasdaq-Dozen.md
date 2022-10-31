@@ -1,5 +1,3 @@
-# Nasdaq Dozen Evaluation Method
-
 [Link to Overview](http://ppstockanalysis.weebly.com/nasdaq-dozen.html)
 
 Metric | Explanation | Pass | Fail | Method
